@@ -1,5 +1,8 @@
 # Codex Skill for Gemini CLI 🔄🤖
 
+> [!WARNING]
+> **Archived — no longer maintained (December 2026).** Google has replaced Gemini CLI with Antigravity (`agy`), so this project is obsolete. It stays here read-only for reference. Modern coding agents can call `agy` (or any other agent CLI) directly from the shell, so a plugin like this is no longer needed.
+
 A specialized skill that teaches Gemini CLI how to delegate code reviews, adversarial design checks, and complex tasks to the OpenAI Codex CLI.
 
 *Version: 1.0.0*
